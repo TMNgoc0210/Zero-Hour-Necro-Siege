@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0076208e2a92dbe49875283c24285e74, type: 3}
+  m_Name: BurstGun
+  m_EditorClassIdentifier: 
+  gunName: DV-860
+  baseDamage: 125
+  bulletsPerShot: 3
+  bulletCapacity: 27
+  timeBetweenShots: 0.05
+  reloadTime: 1.5
+  gunType: 3
+  bulletSpreadAngle: 5
+  gunSprite: {fileID: -1399499462, guid: cd1af2795f21eec4cb4e84a7cda8bd59, type: 3}
+  gunUISprite: {fileID: -721890504, guid: cd1af2795f21eec4cb4e84a7cda8bd59, type: 3}
+  shootVisualOffset: {x: 0, y: 0}
+  gunPrice: 1250
+  ammoPrice: 500
+  shootSound: {fileID: 8300000, guid: f2efcb53a9693f142b7d29b965f3097b, type: 3}
+  reloadSound: {fileID: 8300000, guid: dbcc95c41e97f7f4f949cb26d2fc8709, type: 3}
+  emptySound: {fileID: 8300000, guid: 95fbcd5fa1cc482448f28859bae160b3, type: 3}
+  shootSoundTimeBetweenPlay: 0
